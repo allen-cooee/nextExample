@@ -9,12 +9,12 @@ export async function generateStaticParams() {
 
 // Ensure the rest of your page component is present
 export default function VirtualMobileNumberPage({ params }) {
-  const { locale } = params;
+  // const { locale } = params;
   // Your page logic here...
   return (
     <div>
       <h1>Virtual Mobile Number for Poland</h1>
-      <p>Current locale: {locale}</p>
+      {/* <p>Current locale: {locale}</p> */}
     </div>
   );
 }
